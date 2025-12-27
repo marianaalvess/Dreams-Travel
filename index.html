@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dreams Travel</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-flex">
+
+    <div class="logo">
+      Dreams<span>Travel</span>
+    </div>
+
+    <nav id="main-nav" class="nav-menu" role="navigation" aria-hidden="true">
+      <ul class="nav-links">
+        <li><a href="#destinos">Destinos</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacto">Contactos</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-right">
+      <a href="tel:+351912345678" class="phone-link">
+        <i data-lucide="phone"></i>
+        <span>+351 912 345 678</span>
+      </a>
+
+      <!-- Use inline SVGs for the menu button to avoid manipulating icons via JS/libraries -->
+      <button type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
+        <span class="menu-icon" aria-hidden="true">
+          <!-- hamburger -->
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 7h18M3 12h18M3 17h18"></path>
+          </svg>
+          <!-- close -->
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content container">
+    <h1>Viaje com <span>Exclusividade</span></h1>
+    <p class="hero-subtitle-top">Experiências únicas em destinos extraordinários</p>
+  </div>
+</section>
+
+<section class="search-container" id="procurar">
+  <div class="container">
+    <div class="search-box">
+
+      <div class="search-header">
+        <h2 class="search-box-title">Encontre a sua próxima viagem</h2>
+      </div>
+
+      <form class="search-form-wrapper">
+
+        <div class="search-grid">
+
+          <div class="input-group">
+            <label><i data-lucide="map-pin"></i> Destino</label>
+            <div class="sub-input">
+              <small>Explore</small>
+              <input type="text" placeholder="Para onde quer ir?">
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label><i data-lucide="calendar"></i> Datas</label>
+            <div class="date-inputs">
+              <div class="sub-input">
+                <small>Check-in</small>
+                <input type="date">
+              </div>
+              <div class="sub-input">
+                <small>Check-out</small>
+                <input type="date">
+              </div>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label><i data-lucide="users"></i> Pessoas</label>
+            <div class="traveler-inputs">
+              <div class="sub-input">
+                <small>Adultos</small>
+                <input type="number" value="2">
+              </div>
+              <div class="sub-input">
+                <small>Crianças</small>
+                <input type="number" value="0">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="search-footer">
+          <div class="search-options">
+            <label class="checkbox-option">
+              <input type="checkbox">
+              Pequeno-almoço incluído
+            </label>
+            <label class="checkbox-option">
+              <input type="checkbox">
+              Cancelamento grátis
+            </label>
+          </div>
+
+          <button type="submit" class="btn-search ripple">
+            Procurar
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- DESTINOS -->
+<section class="destinations" id="destinos">
+  <div class="container">
+    <div class="section-title reveal">
+      <h2>Os locais mais cobiçados de 2025</h2>
+      <p class="section-subtitle">
+        Selecionados pelos nossos especialistas, com hotéis de confiança, experiências autênticas e voos confortáveis.
+      </p>
+    </div>
+
+    <div class="destinations-grid">
+      <!-- França -->
+      <article class="card reveal">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80" alt="Paris, França">
+          <div class="rating">
+            <i data-lucide="star"></i>
+            4.9 · 128 avaliações
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <div>
+              <h3>França</h3>
+              <p>
+                <i data-lucide="map-pin"></i>
+                Paris · Nice · Marselha
+              </p>
+            </div>
+            <div class="price">
+              <small>desde</small>
+              <span>899€</span>
+            </div>
+          </div>
+          <label class="hotel-option">
+            <input type="checkbox">
+            <span>Adicionar hotel 5★ com pequeno-almoço incluído (+350€)</span>
+          </label>
+          <button class="btn-details ripple">Ver detalhes do pacote</button>
+        </div>
+      </article>
+
+      <!-- Oceano Índico -->
+      <article class="card reveal">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80" alt="Maldivas">
+          <div class="rating">
+            <i data-lucide="star"></i>
+            5.0 · 96 avaliações
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <div>
+              <h3>Oceano Índico</h3>
+              <p>
+                <i data-lucide="umbrella"></i>
+                Maldivas · Maurícia · Seychelles
+              </p>
+            </div>
+            <div class="price">
+              <small>desde</small>
+              <span>1890€</span>
+            </div>
+          </div>
+          <label class="hotel-option">
+            <input type="checkbox">
+            <span>Atualizar para bungalow sobre a água (+350€)</span>
+          </label>
+          <button class="btn-details ripple">Ver detalhes do pacote</button>
+        </div>
+      </article>
+
+      <!-- Grécia -->
+      <article class="card reveal">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=80" alt="Grécia">
+          <div class="rating">
+            <i data-lucide="star"></i>
+            4.8 · 102 avaliações
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <div>
+              <h3>Grécia</h3>
+              <p>
+                <i data-lucide="sun"></i>
+                Atenas · Santorini · Mykonos
+              </p>
+            </div>
+            <div class="price">
+              <small>desde</small>
+              <span>1099€</span>
+            </div>
+          </div>
+          <label class="hotel-option">
+            <input type="checkbox">
+            <span>Adicionar cruzeiro pelas ilhas (+350€)</span>
+          </label>
+          <button class="btn-details ripple">Ver detalhes do pacote</button>
+        </div>
+      </article>
+
+      <!-- Indonésia -->
+      <article class="card reveal">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?auto=format&fit=crop&w=1200&q=80" alt="Indonésia">
+          <div class="rating">
+            <i data-lucide="star"></i>
+            4.9 · 142 avaliações
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <div>
+              <h3>Indonésia</h3>
+              <p>
+                <i data-lucide="trees"></i>
+                Bali · Java · Komodo
+              </p>
+            </div>
+            <div class="price">
+              <small>desde</small>
+              <span>1390€</span>
+            </div>
+          </div>
+          <label class="hotel-option">
+            <input type="checkbox">
+            <span>Adicionar experiências de spa e bem-estar (+350€)</span>
+          </label>
+          <button class="btn-details ripple">Ver detalhes do pacote</button>
+        </div>
+      </article>
+
+      <!-- Itália -->
+      <article class="card reveal">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?auto=format&fit=crop&w=1200&q=80" alt="Itália">
+          <div class="rating">
+            <i data-lucide="star"></i>
+            4.7 · 98 avaliações
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <div>
+              <h3>Itália</h3>
+              <p>
+                <i data-lucide="landmark"></i>
+                Roma · Veneza · Costa Amalfitana
+              </p>
+            </div>
+            <div class="price">
+              <small>desde</small>
+              <span>949€</span>
+            </div>
+          </div>
+          <label class="hotel-option">
+            <input type="checkbox">
+            <span>Adicionar tour gastronómico exclusivo (+350€)</span>
+          </label>
+          <button class="btn-details ripple">Ver detalhes do pacote</button>
+        </div>
+      </article>
+
+      <!-- E.A.U. -->
+      <article class="card reveal">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80" alt="E.A.U.">
+          <div class="rating">
+            <i data-lucide="star"></i>
+            4.9 · 87 avaliações
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <div>
+              <h3>E.A.U.</h3>
+              <p>
+                <i data-lucide="building-2"></i>
+                Dubai · Abu Dhabi
+              </p>
+            </div>
+            <div class="price">
+              <small>desde</small>
+              <span>1299€</span>
+            </div>
+          </div>
+          <label class="hotel-option">
+            <input type="checkbox">
+            <span>Adicionar safari no deserto premium (+350€)</span>
+          </label>
+          <button class="btn-details ripple">Ver detalhes do pacote</button>
+        </div>
+      </article>
+
+      <!-- Japão -->
+      <article class="card reveal">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=1200&q=80" alt="Japão">
+          <div class="rating">
+            <i data-lucide="star"></i>
+            5.0 · 120 avaliações
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <div>
+              <h3>Japão</h3>
+              <p>
+                <i data-lucide="train"></i>
+                Tóquio · Quioto · Osaka
+              </p>
+            </div>
+            <div class="price">
+              <small>desde</small>
+              <span>1990€</span>
+            </div>
+          </div>
+          <label class="hotel-option">
+            <input type="checkbox">
+            <span>Adicionar passe de comboio ilimitado (+350€)</span>
+          </label>
+          <button class="btn-details ripple">Ver detalhes do pacote</button>
+        </div>
+      </article>
+
+      <!-- EUA & Brasil -->
+      <article class="card reveal">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="EUA e Brasil">
+          <div class="rating">
+            <i data-lucide="star"></i>
+            4.8 · 110 avaliações
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <div>
+              <h3>EUA & Brasil</h3>
+              <p>
+                <i data-lucide="globe-2"></i>
+                Nova Iorque · Miami · Rio de Janeiro
+              </p>
+            </div>
+            <div class="price">
+              <small>desde</small>
+              <span>1499€</span>
+            </div>
+          </div>
+          <label class="hotel-option">
+            <input type="checkbox">
+            <span>Adicionar visitas guiadas exclusivas (+350€)</span>
+          </label>
+          <button class="btn-details ripple">Ver detalhes do pacote</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TESTEMUNHOS (de volta) -->
+<section class="testimonials" id="depoimentos">
+  <div class="container">
+    <div class="section-title reveal">
+      <h2>Histórias de quem já viajou connosco</h2>
+      <p class="section-subtitle">
+        A satisfação de quem já explorou o mundo connosco.
+      </p>
+    </div>
+
+    <div class="testimonials-grid">
+      <article class="testimony-card reveal-up">
+        <div class="stars">★★★★★</div>
+        <p>
+          "Viagem incrível para as Maldivas. Tudo muito bem organizado e o suporte foi constante. Experiência 5 estrelas!"
+        </p>
+        <div class="user">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" alt="">
+          <div>
+            <strong>Mariana Costa</strong>
+            <span>Lua de mel nas Maldivas</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimony-card reveal-up">
+        <div class="stars">★★★★★</div>
+        <p>
+          "Paris foi um sonho. O hotel sugerido pela agência era fabuloso e muito bem localizado. Recomendo vivamente."
+        </p>
+        <div class="user">
+          <img src="https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?auto=format&fit=crop&w=400&q=80" alt="">
+          <div>
+            <strong>João Almeida</strong>
+            <span>Escapadinha romântica em Paris</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimony-card reveal-up">
+        <div class="stars">★★★★★</div>
+        <p>
+          "Tóquio superou as expectativas. O roteiro personalizado foi essencial para aproveitarmos cada minuto."
+        </p>
+        <div class="user">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" alt="">
+          <div>
+            <strong>Ana Ribeiro</strong>
+            <span>Experiência cultural no Japão</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container faq-container">
+    <div class="section-title reveal">
+      <h2>Tudo o que precisa de saber</h2>
+      <p class="section-subtitle">
+        As perguntas mais frequentes sobre reservas, pagamentos e apoio durante a viagem.
+      </p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item reveal-up">
+        <div class="faq-question">
+          <span>Quais são as formas de pagamento disponíveis?</span>
+          <i data-lucide="chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>
+            Aceitamos Cartão de Crédito, Transferência Bancária e MB Way. Pode parcelar o pagamento da sua viagem em até 10 vezes sem juros adicionais.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal-up">
+        <div class="faq-question">
+          <span>Os pacotes incluem seguro de viagem?</span>
+          <i data-lucide="chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>
+            Sim, todos os nossos pacotes base incluem um seguro de viagem obrigatório. Oferecemos também planos premium com coberturas médicas alargadas.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal-up">
+        <div class="faq-question">
+          <span>Posso alterar datas ou nomes depois de reservar?</span>
+          <i data-lucide="chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>
+            Sim, as alterações dependem das políticas da companhia aérea e do hotel. Garantimos apoio total na gestão destes processos.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal-up">
+        <div class="faq-question">
+          <span>Tenho apoio durante a viagem?</span>
+          <i data-lucide="chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>
+            Os nossos consultores especialistas estão disponíveis 24/7 para planear a sua viagem ideal e prestar suporte sempre que necessário.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPORTE / CONTACTO -->
+<section class="support" id="contacto">
+  <div class="container support-grid">
+    <div class="support-text reveal">
+      <h2>Suporte dedicado em cada etapa da viagem</h2>
+      <p class="section-subtitle">
+        Desde o primeiro contacto até ao regresso a casa, acompanhamos cada detalhe da sua experiência.
+      </p>
+      <ul class="support-info-list">
+        <li>
+          <i data-lucide="headphones"></i>
+          Consultores especializados disponíveis 24/7
+        </li>
+        <li>
+          <i data-lucide="shield-check"></i>
+          Parceiros certificados e seguros de confiança
+        </li>
+        <li>
+          <i data-lucide="globe-2"></i>
+          Atendimento em português, inglês e espanhol
+        </li>
+      </ul>
+    </div>
+
+    <form class="support-form reveal-up">
+      <h3>Planeie a sua próxima viagem connosco</h3>
+      <input type="text" placeholder="O seu nome completo">
+      <input type="email" placeholder="O seu melhor e-mail">
+      <input type="tel" placeholder="Contacto telefónico">
+      <textarea placeholder="Conte-nos o destino, datas aproximadas e tipo de viagem que procura."></textarea>
+      <button type="submit" class="btn-primary ripple">
+        Pedir proposta personalizada
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="logo">Dreams<span>Travel</span></div>
+      <p>
+        A agência que transforma sonhos em memórias inesquecíveis. Trabalhamos com os melhores parceiros para garantir segurança, conforto e experiências autênticas.
+      </p>
+    </div>
+    <div class="footer-links">
+      <h4>Mapa do site</h4>
+      <a href="#inicio">Início</a>
+      <a href="#destinos">Destinos</a>
+      <a href="#pacotes">Pacotes</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="footer-trust">
+      <h4>Segurança & Confiança</h4>
+      <div class="trust-icons">
+        <i data-lucide="shield"></i>
+        <i data-lucide="lock"></i>
+        <i data-lucide="credit-card"></i>
+      </div>
+      <p>
+        Pagamentos seguros, parceiros certificados e apoio permanente antes, durante e depois da sua viagem.
+      </p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    © 2025 Dreams Travel. Todos os direitos reservados.
+  </div>
+</footer>
+
+<!-- scripts (only once, at the end) -->
+<script src="script.js"></script>
+<script> if (window.lucide) lucide.createIcons(); </script>
+</body>
+</html>
